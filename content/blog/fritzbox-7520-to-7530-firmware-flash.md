@@ -111,7 +111,7 @@ What this does: the box now reports itself as a 7530 (HW 236), so the 7530 recov
 
 > **Is it still worth it? (as of Dec 2026)**
 >
-> AVM now ships FRITZ!OS 8.x for the stock 7520 as well, so the firmware gap is smaller than it was in 2020. The main things you gain are the 2 extra LAN ports, USB 3.0 and quicker updates. Compare the current 7520 and 7530 release notes before you start.
+> AVM now ships FRITZ!OS 8.x for the stock 7520 as well, so the firmware gap is smaller than it was in 2020. The main things you gain are the 2 extra Gigabit LAN ports, USB 3.0 and quicker updates. Compare the current 7520 and 7530 release notes before you start.
 
 ## Going back to a 7520
 
