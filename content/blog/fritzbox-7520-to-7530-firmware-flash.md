@@ -4,7 +4,7 @@ date: 2026-12-22
 description: "How to put the stock FRITZ!Box 7530 firmware on a FRITZ!Box 7520 Type A to unlock all four Gigabit LAN ports."
 ---
 
-This puts the stock FRITZ!OS for the **7530** on a **7520 Type A**. On Type A the hardware is the same as the 7530. Only the firmware limits the 7520 (2× instead of 4× Gigabit LAN, plus some missing features). Afterwards the box identifies itself as a 7530.
+This puts the stock FRITZ!OS for the **7530** on a **7520 Type A**. On Type A the hardware is the same as the 7530. Only the firmware limits the 7520 (2× instead of 4× Gigabit LAN, USB 2.0 instead of 3.0, plus some missing features). Afterwards the box identifies itself as a 7530.
 
 > **Sources**
 >
@@ -111,7 +111,7 @@ What this does: the box now reports itself as a 7530 (HW 236), so the 7530 recov
 
 > **Is it still worth it? (as of Dec 2026)**
 >
-> AVM now ships FRITZ!OS 8.x for the stock 7520 as well, so the firmware gap is smaller than it was in 2020. The main things you gain are the 2 extra LAN ports and quicker updates. Compare the current 7520 and 7530 release notes before you start.
+> AVM now ships FRITZ!OS 8.x for the stock 7520 as well, so the firmware gap is smaller than it was in 2020. The main things you gain are the 2 extra LAN ports, USB 3.0 and quicker updates. Compare the current 7520 and 7530 release notes before you start.
 
 ## Going back to a 7520
 
